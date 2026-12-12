@@ -1,0 +1,6 @@
+**/build/
+**/.dart_tool/
+**/node_modules/
+backend/.env
+.idea/
+.vscode/

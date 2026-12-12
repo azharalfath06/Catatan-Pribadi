@@ -1,0 +1,15 @@
+CREATE DATABASE IF NOT EXISTS catatan_pribadi
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE catatan_pribadi;
+
+CREATE TABLE IF NOT EXISTS notes (
+  id BIGINT UNSIGNED NOT NULL AUTO_INCREMENT,
+  title VARCHAR(180) NOT NULL,
+  content TEXT NOT NULL,
+  is_favorite BOOLEAN NOT NULL DEFAULT FALSE,
+  created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
+  updated_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+  PRIMARY KEY (id),
+  INDEX idx_notes_favorite (is_favorite),
+  INDEX idx_notes_updated (updated_at)
+);
