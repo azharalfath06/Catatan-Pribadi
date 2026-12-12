@@ -45,6 +45,10 @@ Tes melalui browser: `http://localhost:3000/api/health`
 
 Backend harus aktif selama aplikasi digunakan.
 
+### Jalankan backend otomatis saat folder dibuka di VS Code
+
+Konfigurasi `.vscode/tasks.json` menjalankan `npm run dev` otomatis saat folder proyek dibuka. Jika VS Code meminta izin, pilih **Allow Automatic Tasks**. Pastikan MySQL sudah aktif dan file `backend/.env` sudah dikonfigurasi. Untuk menghentikan backend, hentikan task di terminal VS Code.
+
 ## 4. Siapkan dan jalankan Flutter
 Folder `frontend` berisi source code aplikasi. Buat dahulu file platform Flutter (Android/Web) satu kali:
 ```bash

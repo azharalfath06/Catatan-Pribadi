@@ -3,4 +3,5 @@
 **/node_modules/
 backend/.env
 .idea/
-.vscode/
+.vscode/*
+!.vscode/tasks.json
